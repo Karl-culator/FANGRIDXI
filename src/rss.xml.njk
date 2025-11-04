@@ -1,0 +1,27 @@
+---
+eleventyExcludeFromCollections: true
+permalink: /rss.xml
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>{{ site.title | safe }}</title>
+    <link>{{ site.url }}</link>
+    <description>{{ site.description | safe }}</description>
+    {% for post in collections.posts | reverse %}
+    <item>
+      <title>{{ post.data.title | safe }}</title>
+      <link>{{ site.url }}{{ post.url }}</link>
+      <guid isPermaLink="true">{{ site.url }}{{ post.url }}</guid>
+      {% if post.date %}
+      <pubDate>{{ post.date | rfc2822 }}</pubDate>
+      {% endif %}
+      {% if post.data.description %}
+      <description><![CDATA[{{ post.data.description }}]]></description>
+      {% else %}
+      <description><![CDATA[{{ post.templateContent | safe }}]]></description>
+      {% endif %}
+    </item>
+    {% endfor %}
+  </channel>
+</rss>

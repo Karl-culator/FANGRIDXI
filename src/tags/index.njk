@@ -1,0 +1,13 @@
+---
+layout: base.njk
+title: Tags
+---
+
+<h2>Tags</h2>
+<ul class="tags-list">
+  {% for tag in tagList %}
+    <li><a href="/tags/{{ tag | slug }}/">{{ tag }}</a> ({{ collections.posts | postsByTag(tag) | length }})</li>
+  {% else %}
+    <li>No tags yet</li>
+  {% endfor %}
+</ul>

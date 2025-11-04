@@ -1,0 +1,15 @@
+/* Minimal styles for the starter */
+:root{--wrap:900px;color:#222;font-family:Segoe UI,Roboto, system-ui, -apple-system, "Helvetica Neue", Arial}
+body{margin:0;color:var(--color,#222);font-family:var(--font-family,Segoe UI,Roboto, system-ui);line-height:1.6}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:1.25rem}
+header{background:#f7f7f7;border-bottom:1px solid #e5e5e5;padding:1rem 0}
+h1{margin:0;font-size:1.4rem}
+.tagline{margin:0;color:#666}
+.nav{margin-top:.5rem}
+.nav a{margin-right:0.75rem;color:#0366d6;text-decoration:none}
+.tags-list{list-style:none;padding-left:0;display:flex;flex-wrap:wrap;gap:.5rem}
+.tags-list li{background:#f1f1f1;border-radius:4px;padding:.25rem .5rem}
+.posts{list-style:none;padding-left:0}
+.posts li{padding:.5rem 0;border-bottom:1px dashed #eee}
+article.post h2{margin-top:0}
+footer{padding:2rem 0;color:#666}
